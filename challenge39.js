@@ -1,0 +1,5 @@
+let colors = ["red", "green"];
+
+colors.splice(1, 0, "blue");
+
+console.log(colors);
